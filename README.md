@@ -2,7 +2,7 @@
 # Activation
 
 ```powershell
-git clone --depth 1 [https://github.com/adithyaabhilash23/my-antigravity-skills.git](https://github.com/adithyaabhilash23/my-antigravity-skills.git) .agents; Remove-Item -Recurse -Force .agents\.git
+git clone --depth 1 https://github.com/adithyaabhilash23/my-antigravity-skills.git .agents; Remove-Item -Recurse -Force .agents\.git
 ```
 
 # my-antigravity-skills
