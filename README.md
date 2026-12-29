@@ -1,3 +1,9 @@
+
+# Activation
+
+git clone --depth 1 https://github.com/adithyaabhilash23/my-antigravity-skills.git .agents
+Remove-Item -Recurse -Force .agents\.git
+
 # my-antigravity-skills
 
 Standalone, zero-dependency customization pack for **Google Antigravity IDE**, curated from `affaan-m/ECC` (v2.2.3) and adapted for:
